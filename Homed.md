@@ -1,0 +1,1 @@
+If you want All te information you need is in [https://www.cavepot.com/blog/first-steeps-with-react-native/](https://www.cavepot.com/blog/first-steeps-with-react-native/)
